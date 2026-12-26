@@ -1,0 +1,9 @@
+# Changelog
+
+## v0.1.0
+
+First release.
+
+- Gives you the Y Hotel suite back after Chapter 4.
+- Opens the 7th floor in the lift, and the doors to the balcony.
+- Two looks: lived in, or a plain hotel room.
