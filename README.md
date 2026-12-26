@@ -8,11 +8,25 @@ You lose the suite at the Y Hotel when Chapter 4 ends, and the lift no longer ta
 
 </div>
 
+<!-- photos -->
+![The pool at the Y Hotel](images/cover.jpg)
+<!-- /photos -->
+
 ## What this mod does
 - **Makes the suite yours again.** Jason and Lucia both own it, and the door is unlocked.
 - **Opens the 7th floor in the lift,** so you can get up there.
 - **Opens the balcony.** You can walk out through the sliding doors.
 - **Lets you pick how it looks.** Lived in by Jason and Lucia, or a plain hotel room.
+
+<!-- photos -->
+| Living room | Bedroom |
+| --- | --- |
+| ![The living and dining room of the Y Hotel suite](images/living-room.jpg) | ![The bedroom in room 701](images/bedroom.jpg) |
+
+| Lobby | View of the pool |
+| --- | --- |
+| ![The lobby of the Y Hotel](images/lobby.jpg) | ![The hotel pool seen from up on the balconies](images/pool-from-balcony.jpg) |
+<!-- /photos -->
 
 ## What you need
 
