@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1
+
+- Fixed the mod not starting on larp-more-better 0.9.
+
+**To update:** Close the game and replace `YHotelSafehouse.dll`.
+
 ## v0.1.0
 
 First release.
